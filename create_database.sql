@@ -1,6 +1,9 @@
 CREATE DATABASE BankCashOrders;
 GO
 
+USE BankCashOrders;
+GO
+
 CREATE TABLE Физические_Лица (
     лицо_ID INT IDENTITY(1,1) PRIMARY KEY,
     имя NVARCHAR(50) NOT NULL,
